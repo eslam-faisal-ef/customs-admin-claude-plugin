@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "customs-admin": {
+      "type": "http",
+      "url": "https://api-prod.customssa.com/mcp/admin"
+    }
+  }
+}
