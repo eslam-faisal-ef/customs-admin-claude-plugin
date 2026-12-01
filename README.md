@@ -11,7 +11,7 @@
 
 إضافة (plugin) لـ Claude Code تربط Claude بخادم MCP الخاص بالإدارة في منصة التخليص الجمركي،
 وتضيف مهارة `customs-admin-ops` لمهام الإدارة اليومية: مؤشرات الأداء، مقدمو الخدمة بانتظار
-الموافقة، الطلبات المتعثرة، طابور الدعم، المدفوعات والمحافظ.
+الموافقة، الطلبات المتعثرة، طابور الدعم، المحتوى والإشعارات، وقراءة المدفوعات والمحافظ.
 
 - **خادم MCP:** `https://api-prod.customssa.com/mcp/admin`
 - **مَن يستخدمها:** حسابات الإدارة فقط (`MODERATOR` و `SUPER_ADMIN`).
@@ -19,6 +19,9 @@
 - **الإجراءات الحساسة على خطوتين:** `admin_request_action` يعرض معاينة ورقم تأكيد
   (`confirmationId`)، ثم `admin_confirm_action` ينفّذ بعد موافقتك الصريحة. المهارة تمنع Claude
   من التنفيذ دون موافقتك، وتمنع تنفيذ عدة إجراءات حساسة دفعة واحدة.
+- **المال للقراءة فقط، دون استثناء:** المدفوعات والاسترداد والسحب والمحافظ وضريبة القيمة المضافة
+  تُقرأ فقط. لا يستطيع Claude الدفع أو الاسترداد أو قبول/رفض السحب أو تعديل المحفظة أو إلغاء
+  دفعة أو تغيير الضريبة. الطلب المدفوع لا يُلغى ولا يُرفض عبر Claude. نفّذ كل ذلك من لوحة التحكم.
 - **كل استدعاء مُسجَّل** في سجل التدقيق ويظهر في لوحة التحكم.
 
 > الأمان لا يعتمد على خصوصية هذا المستودع: الخادم يتحقق من نوع الحساب والصلاحيات ونطاق الدولة
@@ -119,7 +122,7 @@ claude.ai أضف موصلاً مخصصاً منفصلاً بالرابط `https:
 
 A Claude Code plugin that connects Claude to the Customs Clearance **admin MCP server** and adds
 the `customs-admin-ops` skill for daily operations: KPIs, pending provider approvals, stuck
-orders, the support queue, payments and wallets.
+orders, the support queue, content and notifications, and read-only payments and wallets.
 
 - **MCP server:** `https://api-prod.customssa.com/mcp/admin`
 - **Who:** admin accounts only (`MODERATOR`, `SUPER_ADMIN`).
@@ -128,6 +131,10 @@ orders, the support queue, payments and wallets.
 - **Sensitive actions are two-step:** `admin_request_action` returns a preview and a
   `confirmationId`; `admin_confirm_action` executes it after your explicit approval. The skill
   forbids Claude from confirming without your approval and from batching sensitive actions.
+- **Money is read-only, no exceptions:** payments, refunds, withdrawals, wallets and VAT can
+  only be read. Claude cannot pay, refund, approve or reject a withdrawal, adjust a wallet,
+  cancel a payment or change VAT, and cannot cancel or reject a paid order. Do all of that in
+  the dashboard.
 - **Every call is audited** and visible in the dashboard.
 
 > Security does not depend on this repo being private: the server checks account type,
