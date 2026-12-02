@@ -1,6 +1,6 @@
 {
   "name": "customs-admin",
-  "description": "Private marketplace for Customs Clearance admin tooling (MODERATOR / SUPER_ADMIN only).",
+  "description": "Marketplace for Customs Clearance admin tooling (MODERATOR / SUPER_ADMIN only).",
   "owner": {
     "name": "Customs Clearance"
   },
@@ -8,13 +8,13 @@
     {
       "name": "customs-admin",
       "source": "./plugins/customs-admin",
-      "description": "Admin MCP server (https://api-prod.customssa.com/mcp/admin) plus the customs-admin-ops daily-operations skill.",
-      "version": "0.2.2",
+      "description": "Admin MCP server (https://api-prod.customssa.com/mcp/admin) plus the customs-admin-ops operations skill.",
+      "version": "0.3.0",
       "category": "productivity",
       "license": "MIT"
     }
   ],
   "metadata": {
-    "version": "0.2.2"
+    "version": "0.3.0"
   }
 }
