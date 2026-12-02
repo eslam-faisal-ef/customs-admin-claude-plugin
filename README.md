@@ -16,8 +16,11 @@
 - **خادم MCP:** `https://api-prod.customssa.com/mcp/admin`
 - **مَن يستخدمها:** حسابات الإدارة فقط (`MODERATOR` و `SUPER_ADMIN`).
 - **الصلاحيات:** كل أداة تعمل بصلاحيات المشرف نفسه ونطاق دولته فقط — لا أكثر.
-- **الإجراءات الحساسة على خطوتين:** `admin_request_action` يعرض معاينة ورقم تأكيد
-  (`confirmationId`)، ثم `admin_confirm_action` ينفّذ بعد موافقتك الصريحة. المهارة تمنع Claude
+- **كل أداة تؤدي نوعًا واحدًا من العمل:** قراءة أو إنشاء أو تعديل، ولا تحذف أي أداة عادية شيئًا.
+- **الإجراءات الحساسة على خطوتين:** أداة طلب حسب نوع الإجراء (`admin_request_delete` للحذف،
+  و`admin_request_update` للحظر وقبول العروض وساعات العمل، و`admin_request_broadcast` للإشعارات
+  الجماعية) تعرض معاينة ورقم تأكيد (`confirmationId`)، ثم `admin_confirm_action` ينفّذ بعد موافقتك
+  الصريحة. المهارة تمنع Claude
   من التنفيذ دون موافقتك، وتمنع تنفيذ عدة إجراءات حساسة دفعة واحدة.
 - **المال للقراءة فقط، دون استثناء:** المدفوعات والاسترداد والسحب والمحافظ وضريبة القيمة المضافة
   تُقرأ فقط. لا يستطيع Claude الدفع أو الاسترداد أو قبول/رفض السحب أو تعديل المحفظة أو إلغاء
@@ -128,7 +131,10 @@ orders, the support queue, content and notifications, and read-only payments and
 - **Who:** admin accounts only (`MODERATOR`, `SUPER_ADMIN`).
 - **Permissions:** every tool runs with the signed-in admin's own privileges and country scope —
   never more.
-- **Sensitive actions are two-step:** `admin_request_action` returns a preview and a
+- **Each tool does one kind of thing:** it reads, creates or updates; no plain tool deletes.
+- **Sensitive actions are two-step:** a request tool per kind (`admin_request_delete` for
+  deletions, `admin_request_update` for blocks, offer acceptance and working hours,
+  `admin_request_broadcast` for notifications to many users) returns a preview and a
   `confirmationId`; `admin_confirm_action` executes it after your explicit approval. The skill
   forbids Claude from confirming without your approval and from batching sensitive actions.
 - **Money is read-only, no exceptions:** payments, refunds, withdrawals, wallets and VAT can
