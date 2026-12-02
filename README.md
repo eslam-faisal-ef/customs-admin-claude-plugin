@@ -256,3 +256,23 @@ customs-admin-claude-plugin/
 │   └── skills/customs-admin-ops/SKILL.md
 └── README.md
 ```
+
+## What this plugin runs, sends and fetches / ماذا تشغّل الإضافة وماذا ترسل
+
+- **Who can use it:** only Customs Clearance staff (MODERATOR / SUPER_ADMIN). Anyone can install it, but sign-in is refused for non-staff accounts.
+- **Runs:** nothing locally. No scripts, hooks or binaries; only a skill (Markdown) and one remote MCP server entry.
+- **Connects to:** `https://api-prod.customssa.com/mcp/admin` only. Sign-in is OAuth 2.1 on the admin dashboard; the plugin never sees your password.
+- **Sends:** the tool arguments Claude chooses (ids, filters, the text of a reply you asked it to send).
+- **Receives:** dashboard data limited to your own privileges and countries; contact details are masked; money is read-only.
+- **Stores:** nothing in the plugin. Claude Code keeps the OAuth token (15-minute access) in your system credential store. The server logs every call in the dashboard's AI activity page (180 days). A super admin can revoke any admin's access.
+
+- **من يستخدمها:** موظفو التخليص الجمركي فقط (مشرف / مشرف عام). يمكن لأي شخص تثبيتها، لكن تسجيل الدخول مرفوض لغير الموظفين.
+- **التشغيل:** لا شيء على جهازك؛ مهارة (Markdown) وخادم MCP بعيد واحد فقط.
+- **الاتصال:** فقط بـ `https://api-prod.customssa.com/mcp/admin` عبر OAuth 2.1 على لوحة التحكم، ولا ترى الإضافة كلمة مرورك.
+- **ما يُرسَل:** مدخلات الأدوات التي يختارها Claude (أرقام، فلاتر، نص رد طلبت إرساله).
+- **ما يُستقبَل:** بيانات لوحة التحكم ضمن صلاحياتك ودولك فقط؛ بيانات التواصل مخفية جزئيًا؛ المدفوعات للقراءة فقط.
+- **ما يُحفَظ:** لا شيء داخل الإضافة. كل عملية تُسجَّل في صفحة نشاط الذكاء الاصطناعي في لوحة التحكم لمدة 180 يومًا، ويمكن للمشرف العام إلغاء وصول أي مشرف.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

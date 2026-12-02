@@ -9,8 +9,12 @@
       "name": "customs-admin",
       "source": "./plugins/customs-admin",
       "description": "Admin MCP server (https://api-prod.customssa.com/mcp/admin) plus the customs-admin-ops daily-operations skill.",
-      "version": "0.1.0",
-      "category": "productivity"
+      "version": "0.2.0",
+      "category": "productivity",
+      "license": "MIT"
     }
-  ]
+  ],
+  "metadata": {
+    "version": "0.2.0"
+  }
 }
