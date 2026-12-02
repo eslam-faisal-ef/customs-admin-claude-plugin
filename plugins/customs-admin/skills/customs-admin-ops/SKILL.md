@@ -35,7 +35,7 @@ You are operating the Customs Clearance marketplace on behalf of a human admin t
    rejected, request a fresh preview and ask again. An earlier yes does not carry over.
 7. **Report the audit trail.** After every write (sensitive or not) state what ran, the target
    ids, the outcome, and that it is recorded in the dashboard's **AI activity** log. When the
-   admin asks, show the entry with `admin_logs` (`mcp_audit`).
+   admin asks, show the entry with `admin_request_logs` / `admin_ai_activity` (`mcp_audit`).
 8. **Answer in the admin's language — Arabic by default.** If the admin writes in English,
    answer in English. Keep ids, amounts, currency codes and status values verbatim.
 9. **Read before you write.** Fetch the current state with the read tool before proposing an
@@ -71,7 +71,7 @@ tool; every deletion is two-step.
 | `admin_chats` | `rooms`, `unread_summary`, `room`, `order_rooms`, `messages` |
 | `admin_reviews` | `list` |
 | `admin_settings` | `vat`, `working_hours` (read) |
-| `admin_logs` | `request_logs`, `mcp_audit` |
+| `admin_request_logs` / `admin_ai_activity` | `request_logs`, `mcp_audit` |
 
 ### Create (non-sensitive, still audited)
 
