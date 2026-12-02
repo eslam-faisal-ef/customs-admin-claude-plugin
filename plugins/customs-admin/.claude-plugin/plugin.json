@@ -16,5 +16,9 @@
   "license": "MIT",
   "displayName": "Customs Clearance Admin",
   "homepage": "https://customssa.com",
-  "repository": "https://github.com/waffrah/customs-admin-claude-plugin"
+  "repository": "https://github.com/waffrah/customs-admin-claude-plugin",
+  "privacyPolicyUrl": "https://customssa.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://customssa.com/en/terms",
+  "supportUrl": "mailto:support@customssa.com",
+  "documentationUrl": "https://github.com/waffrah/customs-admin-claude-plugin#readme"
 }
