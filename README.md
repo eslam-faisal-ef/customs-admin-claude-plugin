@@ -48,7 +48,7 @@
 3. تحقق من الوصول:
 
    ```bash
-   git ls-remote https://github.com/eslam-faisal-ef/customs-admin-claude-plugin.git
+   git ls-remote https://github.com/waffrah/customs-admin-claude-plugin.git
    ```
 
 4. التحديث التلقائي معطّل افتراضياً لهذا السوق. فعّله من `/plugin` ← **Marketplaces** ←
@@ -60,14 +60,14 @@
 داخل Claude Code نفّذ:
 
 ```text
-/plugin marketplace add eslam-faisal-ef/customs-admin-claude-plugin
+/plugin marketplace add waffrah/customs-admin-claude-plugin
 /plugin install customs-admin@customs-admin
 ```
 
 في الجلسة، يفتح أمر التثبيت لوحة `/plugin` على صفحة الإضافة؛ أكّد التثبيت منها. من الطرفية:
 
 ```bash
-claude plugin marketplace add eslam-faisal-ef/customs-admin-claude-plugin
+claude plugin marketplace add waffrah/customs-admin-claude-plugin
 ```
 
 ```bash
@@ -165,7 +165,7 @@ orders, the support queue, content and notifications, and read-only payments and
 3. Check access:
 
    ```bash
-   git ls-remote https://github.com/eslam-faisal-ef/customs-admin-claude-plugin.git
+   git ls-remote https://github.com/waffrah/customs-admin-claude-plugin.git
    ```
 
 4. Auto-update is off by default for this marketplace. Turn it on in `/plugin` →
@@ -178,7 +178,7 @@ orders, the support queue, content and notifications, and read-only payments and
 Inside Claude Code:
 
 ```text
-/plugin marketplace add eslam-faisal-ef/customs-admin-claude-plugin
+/plugin marketplace add waffrah/customs-admin-claude-plugin
 /plugin install customs-admin@customs-admin
 ```
 
@@ -186,7 +186,7 @@ In a session, the install command opens the `/plugin` panel on the plugin's page
 install there. From a shell:
 
 ```bash
-claude plugin marketplace add eslam-faisal-ef/customs-admin-claude-plugin
+claude plugin marketplace add waffrah/customs-admin-claude-plugin
 ```
 
 ```bash

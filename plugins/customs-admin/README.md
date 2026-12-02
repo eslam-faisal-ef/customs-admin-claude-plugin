@@ -17,7 +17,7 @@ Authenticate and approve on the dashboard consent page.
 Install (Claude Code, needs read access to the private repo):
 
 ```text
-/plugin marketplace add eslam-faisal-ef/customs-admin-claude-plugin
+/plugin marketplace add waffrah/customs-admin-claude-plugin
 /plugin install customs-admin@customs-admin
 ```
 

@@ -1,6 +1,6 @@
 {
   "name": "customs-admin",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Customs Clearance admin plugin: connects Claude to the admin MCP server (bounded by each admin's privileges and country scope, two-step confirmation for sensitive actions, every call audited) and adds the customs-admin-ops daily-operations skill.",
   "author": {
     "name": "Customs Clearance",
@@ -16,8 +16,8 @@
   "license": "MIT",
   "displayName": "Customs Clearance Admin",
   "homepage": "https://customssa.com",
-  "repository": "https://github.com/eslam-faisal-ef/customs-admin-claude-plugin",
-  "documentationUrl": "https://github.com/eslam-faisal-ef/customs-admin-claude-plugin#readme",
+  "repository": "https://github.com/waffrah/customs-admin-claude-plugin",
+  "documentationUrl": "https://github.com/waffrah/customs-admin-claude-plugin#readme",
   "supportUrl": "https://customssa.com/en",
   "privacyPolicyUrl": "https://customssa.com/en/privacy-policy",
   "termsOfServiceUrl": "https://customssa.com/en/terms"
