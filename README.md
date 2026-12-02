@@ -107,18 +107,6 @@ https://api-prod.customssa.com/mcp/admin
 - **الإعدادات ← التطبيقات المتصلة (Connected apps):** اعرض أذوناتك وألغِ أياً منها فوراً.
   `SUPER_ADMIN` يرى أذونات جميع المشرفين ويستطيع إلغاءها.
 
-### ٦. بيئة التطوير (dev)
-
-الإضافة تشير إلى بيئة الإنتاج. للاختبار على بيئة التطوير أضف خادماً منفصلاً:
-
-```bash
-claude mcp add --transport http customs-admin-dev https://api-dev.customssa.com/mcp/admin
-```
-
-ثم `/mcp` ← `customs-admin-dev` ← Authenticate (تتم الموافقة في لوحة تحكم التطوير). في
-claude.ai أضف موصلاً مخصصاً منفصلاً بالرابط `https://api-dev.customssa.com/mcp/admin`. لا
-تعدّل `.mcp.json` في المستودع لتشير إلى dev.
-
 ---
 
 ## English
@@ -224,18 +212,6 @@ Claude Code plugin only.
 - **AI activity:** every tool call — actor, tool, target, outcome, timestamp.
 - **Settings → Connected apps:** see your grants and revoke any of them instantly.
   `SUPER_ADMIN` sees and can revoke every admin's AI grants.
-
-### 6. Dev environment
-
-The plugin points at production. To test against dev, add a separate server:
-
-```bash
-claude mcp add --transport http customs-admin-dev https://api-dev.customssa.com/mcp/admin
-```
-
-Then `/mcp` → `customs-admin-dev` → Authenticate (consent happens on the dev dashboard). On
-claude.ai, add a separate custom connector with `https://api-dev.customssa.com/mcp/admin`. Do
-not change the repo's `.mcp.json` to point at dev.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "name": "customs-admin",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Customs Clearance admin plugin: connects Claude to the admin MCP server (bounded by each admin's privileges and country scope, two-step confirmation for sensitive actions, every call audited) and adds the customs-admin-ops daily-operations skill.",
   "author": {
     "name": "Customs Clearance",
